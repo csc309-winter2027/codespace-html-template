@@ -1,6 +1,9 @@
 {
   "name": "HTML Codespace (with Live Server)",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24-bookworm",
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {}
+  },
   "forwardPorts": [5500],
   "customizations": {
     "vscode": {
@@ -13,15 +16,6 @@
       "settings": {
         "liveServer.settings.port": 5500,
         "editor.formatOnSave": true
-      }
-    },
-    "codespaces": {
-      "repositories": {
-        "csc309-winter2027/*": {
-          "permissions": {
-            "contents": "write"
-          }
-        }
       }
     }
   },
