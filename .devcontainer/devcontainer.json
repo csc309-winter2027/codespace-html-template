@@ -1,0 +1,20 @@
+{
+  "name": "HTML Codespace (with Live Server)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "forwardPorts": [5500],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ritwickdey.LiveServer",
+        "ms-vscode.live-server",
+        "ecmel.vscode-html-css",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "liveServer.settings.port": 5500,
+        "editor.formatOnSave": true
+      }
+    }
+  },
+  "postCreateCommand": "npm install -g serve"
+}
